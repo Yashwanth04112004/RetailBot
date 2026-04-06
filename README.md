@@ -15,15 +15,16 @@ A production-level, locally deployed Small Language Model (SLM) chatbot designed
 ## Table of Contents
 
 1. [Overview](#overview)
-2. [Key Features](#key-features)
-3. [System Architecture](#system-architecture)
-4. [GUI Interface Design](#gui-interface-design)
-5. [Installation Guide](#installation-guide)
-6. [Configuration](#configuration)
-7. [Retail Domain Enforcement](#retail-domain-enforcement)
-8. [Performance Metrics](#performance-metrics)
-9. [Security & Privacy](#security--privacy)
-10. [Troubleshooting](#troubleshooting)
+2. [Project Structure](#project-structure)
+3. [Key Features](#key-features)
+4. [System Architecture](#system-architecture)
+5. [GUI Interface Design](#gui-interface-design)
+6. [Installation Guide](#installation-guide)
+7. [Configuration](#configuration)
+8. [Retail Domain Enforcement](#retail-domain-enforcement)
+9. [Performance Metrics](#performance-metrics)
+10. [Security & Privacy](#security--privacy)
+11. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -62,6 +63,27 @@ This retail customer support chatbot provides instant responses to customer inqu
 | **Quantization** | GGUF Format | Memory optimization |
 
 ---
+
+## Project Structure
+
+This project is intentionally small and flat so it is easy to run locally and understand at a glance.
+
+```text
+CHATBOT/
+├── config.py            # Application settings, model parameters, and prompts
+├── retail_chatbot.py    # Main chatbot app and Tkinter GUI
+├── retail_knowledge.py  # Retail FAQ and knowledge base content
+├── README.md            # Project documentation
+├── chatbot.log          # Runtime log file created after launch
+└── __pycache__/         # Python bytecode cache
+```
+
+### File Roles
+
+- [config.py](config.py) stores model, GUI, logging, and validation settings.
+- [retail_chatbot.py](retail_chatbot.py) is the main entry point for the chatbot.
+- [retail_knowledge.py](retail_knowledge.py) contains the predefined retail answers and domain data.
+- [README.md](README.md) documents setup, behavior, and usage.
 
 ## Key Features
 
